@@ -1,0 +1,32 @@
+class Solution {
+    public boolean isPalindrome(String s) {
+
+        int left = 0;
+        int right = s.length() - 1;
+
+        while (left < right) {
+
+            // avança o left enquanto não for letra/número
+            while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {
+                left++;
+            }
+
+            // recua o right enquanto não for letra/número
+            while (left < right && !Character.isLetterOrDigit(s.charAt(right))) {
+                right--;
+            }
+
+            char c1 = Character.toLowerCase(s.charAt(left));
+            char c2 = Character.toLowerCase(s.charAt(right));
+
+            if (c1 != c2) {
+                return false;
+            }
+
+            left++;
+            right--;
+        }
+
+        return true;
+    }
+}
