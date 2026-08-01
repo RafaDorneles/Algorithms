@@ -1,6 +1,6 @@
 package Easy;
 
-public class MaximimAverageSubArray1 {
+public class MaximumAverageSubArray1 {
 
     public double findMaxAverage(int[] nums, int k) {
 
