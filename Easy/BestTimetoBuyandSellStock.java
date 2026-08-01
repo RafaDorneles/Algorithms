@@ -3,29 +3,23 @@ package Easy;
 public class BestTimetoBuyandSellStock {
 
     public int maxProfit(int[] prices) {
-
-        int minProfit = prices[0];
-        int maxProfitVarible = 0;
+        
+        int menorPrecoVisto = prices[0];
+        int maiorLucro = 0; 
 
         for (int i = 1; i < prices.length; i++) {
+            
+            int lucroHoje = prices[i] - menorPrecoVisto;
 
-            int profit = prices[i] - minProfit;
-
-            if (profit > maxProfitVarible) {
-
-                maxProfitVarible = profit;
-
+            if (lucroHoje > maiorLucro) {
+                maiorLucro = lucroHoje;
             }
 
-            if (prices[i] < minProfit) {
-
-                minProfit = prices[i];
-
+            if (prices[i] < menorPrecoVisto) {
+                menorPrecoVisto = prices[i];
             }
-
         }
 
-        return maxProfitVarible;
+        return maiorLucro;
     }
-
 }
