@@ -6,12 +6,10 @@ class Solution {
 
         while (left < right) {
 
-            // avança o left enquanto não for letra/número
             while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {
                 left++;
             }
 
-            // recua o right enquanto não for letra/número
             while (left < right && !Character.isLetterOrDigit(s.charAt(right))) {
                 right--;
             }
