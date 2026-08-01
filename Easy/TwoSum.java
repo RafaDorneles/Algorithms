@@ -1,10 +1,11 @@
+package Easy;
 import java.util.HashMap;
 
 class TwoSUm {
     public int[] twoSum(int[] nums, int target) {
 
         HashMap<Integer, Integer> map = new HashMap<>();
-        
+
         for (int i = 0; i < nums.length; i++) {
             int complemento = target - nums[i];
 
